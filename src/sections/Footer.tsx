@@ -1,4 +1,4 @@
-import { Globe, Instagram, Facebook, Send } from 'lucide-react';
+import { Globe, Instagram, Facebook } from 'lucide-react';
 import { useScrollTo } from '@/hooks/useScrollTo';
 
 export function Footer() {
@@ -52,7 +52,9 @@ export function Footer() {
               className="text-kimono/30 hover:text-kimono/70 transition-colors"
               aria-label="Telegram"
             >
-              <Send className="w-5 h-5" />
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M21.5 4.5L2.5 11l7 2.5M21.5 4.5l-7 15-4.5-7M21.5 4.5L9.5 13.5" />
+              </svg>
             </a>
           </div>
         </div>

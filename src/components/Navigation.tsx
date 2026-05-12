@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Globe, Instagram, Facebook, Send, Menu, X } from 'lucide-react';
+import { Globe, Menu, X } from 'lucide-react';
 import { useScrollTo } from '@/hooks/useScrollTo';
 
 export function Navigation() {
@@ -57,18 +57,6 @@ export function Navigation() {
             Book
           </button>
 
-          {/* Social Icons - Desktop */}
-          <div className="hidden lg:flex flex-col items-center gap-3 absolute right-6 top-1/2 -translate-y-1/2">
-            <a href="#" className="text-kimono/30 hover:text-kimono/70 transition-colors" aria-label="Instagram">
-              <Instagram className="w-5 h-5" />
-            </a>
-            <a href="#" className="text-kimono/30 hover:text-kimono/70 transition-colors" aria-label="Facebook">
-              <Facebook className="w-5 h-5" />
-            </a>
-            <a href="#" className="text-kimono/30 hover:text-kimono/70 transition-colors" aria-label="Telegram">
-              <Send className="w-5 h-5" />
-            </a>
-          </div>
 
           {/* Mobile Menu Toggle */}
           <button
@@ -106,17 +94,7 @@ export function Navigation() {
             >
               Book
             </button>
-            <div className="flex items-center gap-6 mt-4">
-              <a href="#" className="text-kimono/40 hover:text-kimono/70 transition-colors" aria-label="Instagram">
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="text-kimono/40 hover:text-kimono/70 transition-colors" aria-label="Facebook">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="text-kimono/40 hover:text-kimono/70 transition-colors" aria-label="Telegram">
-                <Send className="w-5 h-5" />
-              </a>
-            </div>
+
           </div>
         </div>
       )}

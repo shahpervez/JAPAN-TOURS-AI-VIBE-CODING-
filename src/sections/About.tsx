@@ -103,13 +103,13 @@ function CityCluster({
     >
       {/* Node dot */}
       <div
-        className="absolute -left-[calc(0.5rem+1px)] top-1 w-3 h-3 rounded-full bg-lime"
+        className="absolute -left-[calc(0.5rem+1px)] top-1 w-2.5 h-2.5 rounded-full border-2 border-white/60 bg-transparent"
         style={{ transform: 'translateX(-50%)' }}
       />
 
       <div className="space-y-3">
-        <p className="tracked-out text-mousetype">{city.days}</p>
-        <p className="font-body text-lg font-medium text-kimono">
+        <p className="tracked-out" style={{ color: '#888888', fontSize: '10px' }}>{city.days}</p>
+        <p className="font-body text-xl font-semibold text-white">
           {city.name}
         </p>
         <PhotoCluster photos={city.photos} index={index} />
@@ -144,7 +144,7 @@ export function About() {
     <section
       id="about"
       ref={sectionRef}
-      className="relative bg-mist py-[140px] md:py-[160px]"
+      className="relative bg-[#0A0A0A] py-[120px] md:py-[140px]"
     >
       <div className="max-w-[1280px] mx-auto px-6 lg:px-10">
         {/* Heading with hairline rules */}
@@ -162,8 +162,8 @@ export function About() {
             style={{ transformOrigin: 'right' }}
           />
           <h2
-            className="font-display text-kimono text-center whitespace-nowrap"
-            style={{ fontSize: 'clamp(48px, 8vw, 96px)', lineHeight: 1 }}
+            className="font-display text-white text-center whitespace-nowrap"
+            style={{ fontSize: 'clamp(40px, 7vw, 88px)', lineHeight: 1, fontWeight: 900 }}
           >
             ABOUT THE TOUR
           </h2>
@@ -187,36 +187,34 @@ export function About() {
           <div className="space-y-10">
             <motion.p
               variants={itemVariants}
-              className="font-body text-base leading-relaxed text-kimono/75"
+              className="font-body text-sm leading-relaxed text-white/70"
             >
               We've planned a simple and convenient 10-day itinerary for your trip
               to Japan. You'll visit three cities:{" "}
               <motion.span
-                className="text-lime"
+                className="text-lime font-medium"
                 initial={{ opacity: 0 }}
                 animate={isInView ? { opacity: 1 } : {}}
                 transition={{ delay: 0.5, duration: 0.6 }}
               >
-                Osaka, Kyoto, and Tokyo
+                Osaka, Kyoto, and Tokyo.
               </motion.span>
-              .
             </motion.p>
             <motion.p
               variants={itemVariants}
-              className="font-body text-base leading-relaxed text-kimono/75"
+              className="font-body text-sm leading-relaxed text-white/70"
             >
               No need to worry about routes, schedules, or finding places —
               everything is already organized. We'll show you where to go, what to
               see, and where to eat, so you can simply{" "}
               <motion.span
-                className="text-lime"
+                className="text-lime font-medium"
                 initial={{ opacity: 0 }}
                 animate={isInView ? { opacity: 1 } : {}}
                 transition={{ delay: 0.8, duration: 0.6 }}
               >
-                enjoy the journey
+                enjoy the journey.
               </motion.span>
-              .
             </motion.p>
           </div>
 

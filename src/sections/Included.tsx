@@ -59,10 +59,11 @@ function GlassCard({
         transform: isHovered ? 'translateY(-4px)' : 'translateY(0)',
         borderColor: isHovered
           ? 'rgba(212, 248, 122, 0.5)'
-          : 'rgba(255, 255, 255, 0.1)',
+          : 'rgba(255, 255, 255, 0.12)',
         boxShadow: isHovered
-          ? '0 0 40px rgba(212, 248, 122, 0.08), 0 8px 32px rgba(0, 0, 0, 0.2)'
-          : 'none',
+          ? '0 0 40px rgba(212, 248, 122, 0.08), 0 8px 32px rgba(0, 0, 0, 0.4)'
+          : '0 2px 12px rgba(0,0,0,0.3)',
+        background: 'rgba(255,255,255,0.04)',
       }}
     >
       <motion.div
@@ -71,8 +72,8 @@ function GlassCard({
       >
         <Icon className="w-5 h-5 text-lime" strokeWidth={1.5} />
       </motion.div>
-      <p className="tracked-out text-kimono mt-4">{card.title}</p>
-      <p className="font-body text-sm text-kimono/60 mt-3 leading-relaxed">
+      <p className="tracked-out text-white/90 mt-4" style={{ fontSize: '11px' }}>{card.title}</p>
+      <p className="font-body text-sm text-white/50 mt-3 leading-relaxed">
         {card.description}
       </p>
     </motion.div>
@@ -87,7 +88,7 @@ export function Included() {
     <section
       id="included"
       ref={sectionRef}
-      className="relative bg-mist py-[140px] md:py-[160px]"
+      className="relative bg-[#111111] py-[120px] md:py-[140px]"
     >
       <div className="max-w-[1280px] mx-auto px-6 lg:px-10">
         {/* Heading with hairline rule */}
@@ -98,8 +99,8 @@ export function Included() {
           transition={{ duration: 0.6 }}
         >
           <h2
-            className="font-display text-kimono whitespace-nowrap"
-            style={{ fontSize: 'clamp(48px, 8vw, 96px)', lineHeight: 1 }}
+            className="font-display text-white whitespace-nowrap"
+            style={{ fontSize: 'clamp(40px, 7vw, 88px)', lineHeight: 1, fontWeight: 900 }}
           >
             WHAT'S INCLUDED
           </h2>

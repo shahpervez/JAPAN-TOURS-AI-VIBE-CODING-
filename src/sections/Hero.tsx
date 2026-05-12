@@ -85,15 +85,15 @@ export function Hero() {
         <h1
           className="font-display select-none whitespace-nowrap"
           style={{
-            fontSize: 'clamp(140px, 22vw, 320px)',
-            letterSpacing: '0.05em',
+            fontSize: 'clamp(200px, 22vw, 320px)',
+            fontWeight: 900,
+            letterSpacing: '0.06em',
             lineHeight: 1,
-            marginTop: '-12vh',
-            WebkitTextStroke: '2.5px rgba(255, 255, 255, 0.75)',
-            WebkitTextFillColor: 'rgba(255, 255, 255, 0.06)',
-            color: 'rgba(255, 255, 255, 0.06)',
-            textShadow: '0 2px 40px rgba(80, 60, 40, 0.3), 0 0 120px rgba(255, 255, 255, 0.08)',
-            filter: 'drop-shadow(0 0 2px rgba(255,255,255,0.15))',
+            marginTop: '-32vh',
+            color: 'rgba(255, 255, 255, 0.95)',
+            WebkitTextFillColor: 'rgba(255, 255, 255, 0.95)',
+            WebkitTextStroke: 'none',
+            textShadow: '0 3px 20px rgba(0, 0, 0, 0.3)',
           }}
         >
           JAPAN

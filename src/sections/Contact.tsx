@@ -32,12 +32,12 @@ export function Contact() {
           className="w-full h-full object-cover"
           loading="lazy"
         />
-        {/* Subtle dark overlay for form readability */}
+        {/* Heavier dark overlay for form readability */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(to bottom, rgba(10,10,10,0.1) 0%, rgba(10,10,10,0.3) 100%)',
+              'linear-gradient(135deg, rgba(5,5,5,0.75) 0%, rgba(5,5,5,0.4) 50%, rgba(5,5,5,0.15) 100%)',
           }}
         />
       </motion.div>
@@ -46,15 +46,23 @@ export function Contact() {
       <div className="relative z-10 min-h-screen flex items-center">
         <div className="max-w-[1280px] mx-auto px-6 lg:px-10 w-full py-20">
           <motion.div
-            className="glass-form max-w-[480px] p-10 md:p-16"
+            className="glass-form max-w-[460px] p-8 md:p-12"
             initial={{ opacity: 0, y: 60 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, ease: smoothEase }}
+            style={{
+              background: 'rgba(10, 10, 10, 0.65)',
+              backdropFilter: 'blur(24px)',
+              WebkitBackdropFilter: 'blur(24px)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              borderRadius: '16px',
+            }}
           >
-            <h3 className="font-serif text-kimono text-2xl md:text-3xl font-light leading-snug">
-              Want to join us, but still have questions?
+            <h3 className="font-body text-white text-2xl md:text-3xl font-semibold leading-snug">
+              Want to join us,
+              <br />but still have questions?
             </h3>
-            <p className="tracked-out text-mousetype mt-6">Leave a request</p>
+            <p className="tracked-out mt-6" style={{ color: '#888', fontSize: '11px' }}>Leave a request</p>
 
             <form className="mt-8 space-y-6" onSubmit={(e) => e.preventDefault()}>
               <div>
