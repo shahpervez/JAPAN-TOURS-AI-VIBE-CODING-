@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 78 88% 72%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 36 52% 90%;
+    --secondary-foreground: 0 0% 4%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 53%;
+    --accent: 350 100% 86%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 100% / 0.1;
+    --input: 0 0% 100% / 0.1;
+    --ring: 78 88% 72%;
+    --radius: 0.625rem;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-[#0A0A0A] text-[#FAFAFA] antialiased;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Hide system cursor on desktop for custom cursor */
+  @media (pointer: fine) {
+    body:not(.reduce-motion) {
+      cursor: none;
+    }
+    body:not(.reduce-motion) a,
+    body:not(.reduce-motion) button,
+    body:not(.reduce-motion) input,
+    body:not(.reduce-motion) textarea,
+    body:not(.reduce-motion) select,
+    body:not(.reduce-motion) [role="button"],
+    body:not(.reduce-motion) [data-cursor="pointer"] {
+      cursor: none;
+    }
+  }
+
+  ::selection {
+    background: rgba(212, 248, 122, 0.3);
+    color: #FAFAFA;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+
+  .font-serif {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .tracked-out {
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .hairline {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .hairline-vertical {
+    width: 1px;
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+  }
+
+  .glass-form {
+    background: rgba(20, 20, 20, 0.5);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+  }
+
+  .text-stroke {
+    -webkit-text-stroke: 1.5px rgba(250, 250, 250, 0.35);
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .nav-link-underline {
+    position: relative;
+  }
+
+  .nav-link-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0%;
+    height: 1px;
+    background: #FAFAFA;
+    transition: width 0.4s ease;
+  }
+
+  .nav-link-underline:hover::after {
+    width: 100%;
+  }
+
+  .input-hairline {
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    background: transparent;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+
+  .input-hairline:focus {
+    border-bottom-color: #D4F87A;
+  }
+
+  .polaroid-shadow {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+}
+
+@layer utilities {
+  .will-change-transform {
+    will-change: transform;
+  }
+}
